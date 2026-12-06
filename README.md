@@ -2,7 +2,7 @@
 
 浏览器端 WebGL 动态壁纸预览，源自 AOSP RenderScript → OpenGL ES / Vulkan 移植。
 
-**在线地址：** [dynnbw.github.io/RE-Android-Live-Wallpapers](https://dynnbw.github.io/RE-Android-Live-Wallpapers/)
+**在线地址：** [reborn-android-live-wallpapers.github.io/RE-Android-Live-Wallpapers-site](https://reborn-android-live-wallpapers.github.io/RE-Android-Live-Wallpapers-site/)
 
 ## 本地运行
 
@@ -39,4 +39,4 @@ python3 -m http.server 8080
 
 完整的 Android 项目 — 30 款壁纸，OpenGL ES 2.0 与 Vulkan 双后端 — 位于仓库 `main` 分支：
 
-[github.com/dynnbw/RE-Android-Live-Wallpapers](https://github.com/dynnbw/RE-Android-Live-Wallpapers)
+[github.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers](https://github.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers)

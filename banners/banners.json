@@ -2,7 +2,7 @@
   "banners": [
     {
       "image": "banner_20260805_1.png",
-      "link": "https://reborn-android-live-wallpapers.github.io/RE-Android-Live-Wallpapers/index.html",
+      "link": "https://reborn-android-live-wallpapers.github.io/RE-Android-Live-Wallpapers-site/index.html",
       "alt": "经典壁纸 · 焕新重生"
     },
     {
@@ -16,7 +16,7 @@
     },
     {
       "image": "banner_20260805_2.png",
-      "link": "https://reborn-android-live-wallpapers.github.io/RE-Android-Live-Wallpapers/index_Holo.html",
+      "link": "https://reborn-android-live-wallpapers.github.io/RE-Android-Live-Wallpapers-site/index_Holo.html",
       "alt": "PC 版现已上线 Wallpaper Engine"
     }
   ]

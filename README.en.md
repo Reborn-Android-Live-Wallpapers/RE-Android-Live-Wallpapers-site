@@ -2,7 +2,7 @@
 
 Browser-based WebGL previews of live wallpapers ported from AOSP RenderScript to OpenGL ES / Vulkan.
 
-**Live site:** [dynnbw.github.io/RE-Android-Live-Wallpapers](https://dynnbw.github.io/RE-Android-Live-Wallpapers/)
+**Live site:** [reborn-android-live-wallpapers.github.io/RE-Android-Live-Wallpapers-site](https://reborn-android-live-wallpapers.github.io/RE-Android-Live-Wallpapers-site/)
 
 ## Running locally
 
@@ -30,4 +30,4 @@ python3 -m http.server 8080
 
 The full Android project — 30 wallpapers with OpenGL ES 2.0 and Vulkan backends — is on the `main` branch of this repository:
 
-[github.com/dynnbw/RE-Android-Live-Wallpapers](https://github.com/dynnbw/RE-Android-Live-Wallpapers)
+[github.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers](https://github.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers)
